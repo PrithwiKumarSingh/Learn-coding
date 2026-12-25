@@ -53,22 +53,23 @@
 # for num in counter: 
 #     print(num);
 
-class FileManager:
-    def __init__(self, filename, mode):
-        self.filename = filename
-        self.mode = mode
+# class FileManager:
+#     def __init__(self, filename, mode):
+#         self.filename = filename
+#         self.mode = mode
 
-    def __enter__(self):
-        print("Entering the Conetext Mangaer")
-        self.file = open(self.filename, self.mode)
-        return self.file
+#     def __enter__(self):
+#         print("Entering the Conetext Mangaer")
+#         self.file = open(self.filename, self.mode)
+#         return self.file
 
-    def __exit__(self, exc_type, exc_value, traceback):
-        print("Exiting the context manager")
-        self.file.close()
+#     def __exit__(self, exc_type, exc_value, traceback):
+#         print("Exiting the context manager")
+#         self.file.close()
 
 
-with FileManager("test.txt", "w") as f:
-    print("Before writing to the file")
-    f.write("Hello, world?")
-    print("After writing to the file")
+# with FileManager("test.txt", "w") as f:
+#     print("Before writing to the file")
+#     f.write("Hello, world?")
+#     print("After writing to the file")
+
